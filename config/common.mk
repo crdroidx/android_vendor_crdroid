@@ -254,9 +254,9 @@ PRODUCT_ARTIFACT_PATH_REQUIREMENT_ALLOWED_LIST += \
 endif
 endif
 
-# SystemUI
 PRODUCT_DEXPREOPT_SPEED_APPS += \
     CarSystemUI \
+    GameSpace \
     SystemUI
 
 PRODUCT_PRODUCT_PROPERTIES += \
