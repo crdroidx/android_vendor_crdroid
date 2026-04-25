@@ -257,6 +257,7 @@ endif
 PRODUCT_DEXPREOPT_SPEED_APPS += \
     CarSystemUI \
     GameSpace \
+    Sandbox \
     SystemUI
 
 PRODUCT_PRODUCT_PROPERTIES += \
