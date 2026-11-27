@@ -51,4 +51,8 @@ PRODUCT_PACKAGES += \
 ifneq ($(TARGET_DISABLE_MATLOG),true)
 PRODUCT_PACKAGES += \
     MatLog
+
+# Enable kernel buffer for MatLog
+PRODUCT_SYSTEM_EXT_PROPERTIES += \
+    ro.logd.kernel=true
 endif
