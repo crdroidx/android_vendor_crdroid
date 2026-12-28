@@ -257,9 +257,9 @@
         <item>device_personalization_services/NowPlaying__ambient_music_apk_music_detector_min_score=0.45</item>
         <item>device_personalization_services/NowPlaying__ambient_music_download_album_art_via_astrea=true</item>
         <item>device_personalization_services/NowPlaying__ambient_music_enable_resource_download_logging=false</item>
-        <item>device_personalization_services/NowPlaying__ambient_music_enhanced_metadata_shards_manifest=4082:https://storage.googleapis.com/music-iq-db/updatable_db_v4/20260929-000124/manifest.json</item>
+        <item>device_personalization_services/NowPlaying__ambient_music_enhanced_metadata_shards_manifest=4091:https://storage.googleapis.com/music-iq-db/updatable_db_v4/20261222-000054/manifest.json</item>
         <item>device_personalization_services/NowPlaying__ambient_music_get_model_state_cooldown_seconds_cloud_search=9</item>
-        <item>device_personalization_services/NowPlaying__ambient_music_index_manifest_17_09_02=3185:https://storage.googleapis.com/music-iq-db/updatable_db_v3/20260927-030057/manifest.json</item>
+        <item>device_personalization_services/NowPlaying__ambient_music_index_manifest_17_09_02=3195:https://storage.googleapis.com/music-iq-db/updatable_db_v3/20261220-030055/manifest.json</item>
         <item>device_personalization_services/NowPlaying__ambient_music_matcher_match_threshold_17_09_02=1.0E-6</item>
         <item>device_personalization_services/NowPlaying__ambient_music_on_demand_enabled=true</item>
         <item>device_personalization_services/NowPlaying__ambient_music_on_demand_music_confidence=0.48</item>
@@ -276,8 +276,11 @@
         <item>device_personalization_services/NowPlaying__create_shortcut_on_np_enabled=true</item>
         <item>device_personalization_services/NowPlaying__default_music_player_setting=true</item>
         <item>device_personalization_services/NowPlaying__dsp_model_checksum_enabled=true</item>
+        <item>device_personalization_services/NowPlaying__enable_now_playing_for_main_user=true</item>
         <item>device_personalization_services/NowPlaying__enable_now_playing_ipc=true</item>
         <item>device_personalization_services/NowPlaying__enable_now_playing_multiuser=true</item>
+        <item>device_personalization_services/NowPlaying__enable_now_playing_sysui_updates=true</item>
+        <item>device_personalization_services/NowPlaying__enable_now_playing_updates=true</item>
         <item>device_personalization_services/NowPlaying__enable_usage_fa=false</item>
         <item>device_personalization_services/NowPlaying__feature_users_count_enabled=true</item>
         <item>device_personalization_services/NowPlaying__federated_analytics_allowed=false</item>
@@ -287,7 +290,7 @@
         <item>device_personalization_services/NowPlaying__on_demand_enable_eager_prompt=true</item>
         <item>device_personalization_services/NowPlaying__on_demand_hide_if_fingerprinter_install_not_confirmed=true</item>
         <item>device_personalization_services/NowPlaying__on_demand_min_supported_aga_version=12.35.17</item>
-        <item>device_personalization_services/NowPlaying__shortcut_direct_create_enabled=false</item>
+        <item>device_personalization_services/NowPlaying__shortcut_direct_create_enabled=true</item>
         <item>device_personalization_services/NowPlaying__youtube_export_enabled=true</item>
 
         <!-- Pixel Search -->
@@ -434,7 +437,7 @@
         <item>device_personalization_services/Translate__interpreter_source_languages=de,en,ja,es,fr,it</item>
         <item>device_personalization_services/Translate__interpreter_target_languages=de,en,ja,es,fr,it</item>
         <item>device_personalization_services/Translate__replace_auto_translate_copied_text_enabled=true</item>
-        <item>device_personalization_services/Translate__text_to_text_language_list=vi,ja,fa,ro,nl,mr,mt,ar,ms,it,eo,is,et,es,iw,zh,uk,af,id,ur,mk,cy,hi,el,be,pt,lt,hr,lv,hu,ht,te,de,bg,th,bn,tl,pl,tr,kn,sv,gl,ko,sw,cs,da,ta,gu,ka,sl,ca,sk</item>
+        <item>device_personalization_services/Translate__text_to_text_language_list=vi,ja,fa,ro,nl,mr,mt,ar,ms,it,eo,is,et,es,iw,zh,uk,af,id,ur,mk,cy,hi,el,be,pt,lt,hr,lv,hu,ht,te,de,bg,th,bn,tl,pl,tr,kn,sv,gl,ko,sw,cs,da,ta,gu,ka,sl,ca,sk,ga,sq,no,fi,ru,fr,en,zh_Hant,fil</item>
         <item>device_personalization_services/Translate__translation_service_enabled=true</item>
         <item>device_personalization_services/Translate__translator_expiration_enabled=true</item>
         <item>device_personalization_services/Translate__use_translate_kit_streaming_api=true</item>
