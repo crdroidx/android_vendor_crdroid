@@ -376,7 +376,7 @@
         <item>device_personalization_services/EchoSmartspace__doorbell_when_for_update_time=true</item>
         <item>device_personalization_services/EchoSmartspace__enable_add_card_explanation_button_on_long_press=true</item>
         <item>device_personalization_services/EchoSmartspace__enable_ambient_data_predictor=true</item>
-        <item>device_personalization_services/EchoSmartspace__enable_calendar_ambient_data=true</item>
+        <item>device_personalization_services/EchoSmartspace__enable_calendar_ambient_data=false</item>
         <item>device_personalization_services/EchoSmartspace__enable_commute_ambient_data=true</item>
         <item>device_personalization_services/EchoSmartspace__enable_consolidated_weather=true</item>
         <item>device_personalization_services/EchoSmartspace__enable_dimensional_logging=true</item>
